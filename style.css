@@ -195,7 +195,7 @@ main { margin-left: 92px; }
   .hero-footer span:last-child { display: none; }
   .manifesto, .practice, .record, .study { padding: 75px 20px 85px; }
   .manifesto-copy { margin: 70px 0 65px; }
-  .manifesto-copy h2 { font-size: 48px; }
+  .manifesto-copy h2 { font-size: min(48px, calc((100vw - 40px) / 8.8)); }
   .manifesto-detail { grid-template-columns: 1fr; gap: 55px; }
   .fact-stack { grid-template-columns: 1fr; }
   .fact-stack article { min-height: 110px; flex-direction: row; align-items: flex-end; }
